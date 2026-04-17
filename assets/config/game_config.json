@@ -1,0 +1,100 @@
+{
+  "player": {
+    "moveSpeed": 5.0,
+    "jumpImpulse": 8.0,
+    "startingHealth": 3,
+    "invincibilityDuration": 3.0,
+    "frameWidth": 36,
+    "frameHeight": 128,
+    "animations": {
+      "STANDING": {
+        "texturePath": "textures/hero/PlayerIdle.png",
+        "frameWidth": 96,
+        "frameHeight": 96,
+        "renderWidth": 96.0,
+        "renderHeight": 96.0,
+        "renderOffsetX": 0.0,
+        "renderOffsetY": -8.0,
+        "startFrame": 0,
+        "frameCount": 4,
+        "frameDuration": 1.0,
+        "looping": true
+      },
+      "RUNNING": {
+        "texturePath": "textures/hero/PlayerRun.png",
+        "frameWidth": 96,
+        "frameHeight": 96,
+        "renderWidth": 96.0,
+        "renderHeight": 96.0,
+        "renderOffsetX": 0.0,
+        "renderOffsetY": -8.0,
+        "startFrame": 0,
+        "frameCount": 6,
+        "frameDuration": 0.1,
+        "looping": true
+      },
+      "JUMPING": {
+        "texturePath": "textures/hero/PlayerJump.png",
+        "frameWidth": 96,
+        "frameHeight": 96,
+        "renderWidth": 96.0,
+        "renderHeight": 96.0,
+        "renderOffsetX": 0.0,
+        "renderOffsetY": -8.0,
+        "startFrame": 0,
+        "frameCount": 6,
+        "frameDuration": 0.15,
+        "looping": true
+      },
+      "CROUCHING": {
+        "texturePath": "textures/hero/PlayerIdle.png",
+        "frameWidth": 96,
+        "frameHeight": 96,
+        "renderWidth": 96.0,
+        "renderHeight": 96.0,
+        "renderOffsetX": 0.0,
+        "renderOffsetY": -8.0,
+        "startFrame": 0,
+        "frameCount": 6,
+        "frameDuration": 1.0,
+        "looping": true
+      },
+      "DYING": {
+        "texturePath": "textures/hero/PlayerDeath.png",
+        "frameWidth": 96,
+        "frameHeight": 96,
+        "renderWidth": 96.0,
+        "renderHeight": 96.0,
+        "renderOffsetX": 0.0,
+        "renderOffsetY": -8.0,
+        "startFrame": 0,
+        "frameCount": 13,
+        "frameDuration": 0.1,
+        "looping": false
+      }
+    }
+  },
+  "enemy": {
+    "startingHealth": 1,
+    "speed": 2.0,
+    "damage": 1,
+    "texturePath": "textures/enemy.png"
+  },
+  "projectile": {
+    "speed": 15.0,
+    "damage": 1,
+    "texturePath": "textures/bullet.png"
+  },
+  "environment": {
+    "child": {
+      "tilesetPath": "maps/tileset.png",
+      "obstacleDamage": 1.0,
+      "platformFriction": 0.2
+    }
+  },
+  "textures": {
+    "player": "textures/player_spritesheet.png",
+    "bullet": "textures/bullet.png",
+    "enemy": "textures/enemy.png"
+  }
+}
